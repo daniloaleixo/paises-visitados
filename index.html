@@ -1,5 +1,7 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta charset="UTF-8">
   <!-- Google Tag Manager -->
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-NBC1094QKX"></script>
@@ -19,7 +21,10 @@
           'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
     })(window, document, 'script', 'dataLayer', 'GTM-PZ2HM8JZ');</script>
   <!-- End Google Tag Manager -->
-  <meta name="viewport" content="width=device-width; initial-scale=1.0; maximum-scale=1.0;">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:wght@600&display=swap">
   <link rel="stylesheet" href="./style.css">
   <script src="./anime.min.js"></script>
   <script src="./script.js"></script>
@@ -34,9 +39,7 @@
     content="países visitados, lista de países, diário de viagem, mapa de viagens, turismo, destinos internacionais, viagem mundial">
 
   <!-- Language and Character Set -->
-  <meta charset="UTF-8">
   <meta name="language" content="pt-BR">
-  <html lang="pt-BR">
 
   <!-- Open Graph (Facebook/WhatsApp) -->
   <meta property="og:title" content="Países Visitados">
@@ -74,8 +77,14 @@
 
 <body>
   <header>
-    <h3>Países visitados</h3>
-    <a href='https://github.com/daniloaleixo/paises-visitados'><img width=22px src='github.png'></img></a>
+    <div class="title">
+      <h1>Países visitados</h1>
+      <p class="hint">Clique num país da lista para marcar</p>
+    </div>
+    <div class="header-actions">
+      <span class="counter" aria-live="polite"></span>
+      <a href="https://github.com/daniloaleixo/paises-visitados" aria-label="GitHub"><img width="22" src="github.png" alt=""></a>
+    </div>
   </header>
   <aside class=countrylist></aside>
   <section class=map></section>
@@ -89,3 +98,4 @@
     </div>
   </noscript>
 </body>
+</html>

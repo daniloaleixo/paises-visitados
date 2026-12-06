@@ -26,7 +26,7 @@ class Country {
     this.sidebarElement.classList.toggle('visited', visited);
     // Update the header title.
     const totalVisited = document.querySelectorAll('.countrylist .entry.visited').length;
-    document.querySelector('header h3').textContent = `Visitados: ${totalVisited}/${document.querySelectorAll('.countrylist .entry').length}`;
+    document.querySelector('header .counter').textContent = `${totalVisited} / ${document.querySelectorAll('.countrylist .entry').length}`;
     // Update visited for the region
     const visitedCountries = this.region.countries.filter(country => country.visited).length;
     const regionElement = this.sidebarElement.closest('.region');
@@ -162,7 +162,7 @@ async function onMapLoaded([map]) {
   // Update title
   const countries = map.regions.reduce((all, region) => [...all, ...region.countries], []);
   const totalVisited = countries.filter(c => c.visited).length;
-  $('header h3').textContent = `Visitados: ${totalVisited}/${countries.length}`;
+  $('header .counter').textContent = `${totalVisited} / ${countries.length}`;
 
   // Hover countries when hovering over
   countrylist.addEventListener('mousemove', hoverCountry, false);
